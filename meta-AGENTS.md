@@ -3,6 +3,10 @@
 请根据下面的简单约束，补充细节，生成详尽的`AGENTS.md`。
 亦可参考同目录的`README.md`。
 如果你想，你可以先主动克隆下文中的fork并浏览，以定向补充细节。
+另外，`AGENTS.md` 内原样包含一句：
+````markdown
+追加内容见 `extra-AGENTS.md`。
+````
 
 【目标】
 清理仓库 https://github.com/axpokl/MineSweeperTetris，

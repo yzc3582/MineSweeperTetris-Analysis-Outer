@@ -1,6 +1,7 @@
 # AGENTS.md
 
 本文件面向在此工作区工作的 AI Agent，说明 **MineSweeperTetris 清理与文档化任务** 的目标、约束和标准流程。
+追加内容见 `extra-AGENTS.md`。
 
 ## 1. 任务总览
 
