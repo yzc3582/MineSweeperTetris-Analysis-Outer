@@ -1,0 +1,61 @@
+# meta-AGENTS.md
+
+请根据下面的简单约束，补充细节，生成详尽的`AGENTS.md`。
+亦可参考同目录的`README.md`。
+如果你想，你可以先主动克隆下文中的fork并浏览，以定向补充细节。
+
+【目标】
+清理仓库 https://github.com/axpokl/MineSweeperTetris，
+并逐步生成README.md，覆盖以下内容：
+- 原仓库和游戏的位置
+- 游戏玩法
+- 编译方法
+  - 产物位置
+  - 清理方法
+- 仓库里现有的文件都有什么用
+
+【背景/严格限制】
+远端已有 [fork](https://github.com/yzc3582/MineSweeperTetris-Analysis)。
+本地工作目录（记为`workspace`）下有.gitignore，
+请据其克隆到`workspace/MineSweeperTetris-Analysis`。
+与github的通信应全程使用ssh信道。
+
+原项目的最大特色是纯古法手搓代码，
+请不要对原版代码进行任何改动，
+所有AI内容（除AGENTS.md和README.md）
+请特地放到仓库的`AI`子文件夹内
+
+keys 文件夹包含完全权限，无密码的GitHub ssh key（临时），推拉时可使用。
+
+【清理内容】
+编译无关的内容，包括：
+- 某些演示视频
+- 外部工具链（Steam相关）
+- ……
+
+【不清理内容】
+- 编译必需的文件（工具链除外）
+- 上游的构建（release*/）
+
+【清理方法】
+README.md从删除前就创建！
+先分类，再从最不重要的开始删除。
+最好想办法带上.gitignore。
+每删除一类前：
+1. 将仓库分支
+2. 在分支内操作
+3. 更新README.md（删除这轮删除类的相关表述）
+4. 合并进主分支
+
+【产物】
+两个GitHub上的仓库：
+- 主仓库yzc3582/MineSweeperTetris-Analysis（保留先前历史）
+- 副仓库yzc3582/MineSweeperTetris-Analysis-Silm（清除先前历史）
+> 注：为什么要分两个仓库：
+> 主仓库保留历史，便于溯源，但不利于完整克隆（由于历史文件可恢复，依旧要克隆几GiB的仓库内容）
+> 副仓库则解决了主仓库的痛点。
+同时产出一个python脚本，用于以Commit为单位同步上游。
+由于上游的复杂性，脚本可能需要智能丢弃某些内容（可能就是.gitignore指定的内容！）
+
+【额外说明】
+可以跟我说一下额外的方法（比如之后直接用Actions结合python脚本自动同步）
