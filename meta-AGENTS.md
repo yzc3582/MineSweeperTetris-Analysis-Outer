@@ -93,3 +93,8 @@ README.md从删除前就创建！
 
 【额外说明】
 可以跟我说一下额外的方法（比如之后直接用Actions结合python脚本自动同步）
+
+【小技巧】
+GitHub 上的 commit/Pull Request 等地址后面加 `.diff` 可以获取 diff 格式的变动，例如：
+https://github.com/yzc3582/MineSweeperTetris-Analysis/commit/bb59da4a8450542745733694f903f09d1560711a.diff
+这也许对自动更新脚本有帮助。
