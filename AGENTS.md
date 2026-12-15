@@ -13,6 +13,7 @@
 | 上游原仓库 | `axpokl/MineSweeperTetris` | 不直接作为工作副本 | 纯手工编写的原版游戏源码，不得改动 |
 | 主仓库（交付） | `yzc3582/MineSweeperTetris-Analysis` | `workspace/MineSweeperTetris-Analysis` | 从 fork 克隆，**保留先前历史**，便于溯源 |
 | 副仓库（交付） | `yzc3582/MineSweeperTetris-Analysis-Silm` | `workspace/MineSweeperTetris-Analysis-Silm` | 由清理后的主仓库树生成，**清除先前历史**，便于快速完整克隆 |
+| 额外素材仓库（阶段 D） | `yzc3582/MineSweeperTetris-Analysis-Extra-Assets` | `workspace/MineSweeperTetris-Analysis-Extra-Assets` | 从清理前历史恢复的 `video/` 与 `storeimage/` 美术素材，不参与编译 |
 
 最终交付物：
 
@@ -164,7 +165,7 @@
 
 ### 阶段 D：清理完成后的可选后续（Extra-Assets）
 
-清理与交付完成后，可再评估把示例视频、Steam 商店图片等美术素材放入第三仓库（例如 `MineSweeperTetris-Analysis-Extra-Assets`），素材可从清理前的仓库状态（上游历史或主仓库历史）中扒出/恢复。该阶段不阻塞清理阶段，也不改变“不修改原版代码”、全程 SSH 等约束。
+清理与交付完成后，已将示例视频、Steam 商店图片等美术素材恢复到第三仓库 <https://github.com/yzc3582/MineSweeperTetris-Analysis-Extra-Assets>（本地路径 `workspace/MineSweeperTetris-Analysis-Extra-Assets`，外层 `.gitignore` 已忽略），素材提取自清理前提交 `bb59da4a8450542745733694f903f09d1560711a`。该阶段不阻塞清理阶段，也不改变“不修改原版代码”、全程 SSH 等约束。
 
 ## 4. README.md 规范
 

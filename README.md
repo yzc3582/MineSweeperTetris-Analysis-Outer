@@ -4,3 +4,5 @@
 
 注意：此为外层仓库，用于让 AI 工作。
 内层仓库可能过于庞大，请移步[yzc3582/MineSweeperTetris-Analysis（原版）](https://github.com/yzc3582/MineSweeperTetris-Analysis)或[yzc3582/MineSweeperTetris-Analysis-Silm（瘦身版；推荐）](https://github.com/yzc3582/MineSweeperTetris-Analysis-Silm)
+
+清理时移除的演示视频与 Steam 商店图片等美术素材恢复在第三仓库：[yzc3582/MineSweeperTetris-Analysis-Extra-Assets](https://github.com/yzc3582/MineSweeperTetris-Analysis-Extra-Assets)（不参与编译）。
